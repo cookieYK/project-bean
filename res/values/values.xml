@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Project Bean</string>
+    <string name="tap">Tap me</string>
+    <color name="background">#FFF8EE</color>
+    <color name="bean">#6B3F24</color>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:colorAccent">@color/bean</item>
+        <item name="android:statusBarColor">@color/bean</item>
+        <item name="android:navigationBarColor">@color/bean</item>
+    </style>
+</resources>
